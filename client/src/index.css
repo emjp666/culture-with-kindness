@@ -111,6 +111,7 @@ p { line-height: 1.7; }
 .pilot-summary p { font-size: 14px; color: var(--muted); max-width: 780px; margin-top: 18px; }
 .pilot-summary p + p { margin-top: 14px; }
 .training-section .section-topline .eyebrow { color: var(--accent-ink); }
+.training-section .workshop-list { margin-top: 32px; }
 .training-meta { display: flex; gap: 24px; font-size: 11px; margin: 37px 0 28px; color: var(--muted); }
 .training-meta span { display: flex; align-items: center; gap: 9px; }
 .workshop { border-top: 1px solid var(--line); }
@@ -292,6 +293,7 @@ details[open] summary .expand-icon svg, .faq-item[open] summary svg { transform:
   .footer-bottom { flex-wrap: wrap; gap: 12px 24px; }
 }
 @media (max-width: 700px) {
+  .training-section .workshop-list { margin-top: 24px; }
   .page-width { width: calc(100% - 40px); }
   .section-space { padding-block: 60px; }
   .header-inner { height: 78px; }
