@@ -14,8 +14,8 @@ export default function Home() {
         <section className="hero page-width">
           <div className="hero-copy">
             <p className="eyebrow"><span className="mint-dot" /> CULTURE WITH KINDNESS · A PROGRAMME BY CLEAN BREAK</p>
-            <h1>A kinder culture.<br /><span className="mint-text">A stronger team.</span></h1>
-            <p className="hero-intro">Trauma-informed training, resources and focused practice support.</p>
+            <h1>A stronger team.<br /><span className="mint-text">A kinder culture.</span></h1>
+            <p className="hero-intro">Trauma-informed training, resources and bespoke practice support.</p>
             <p className="hero-description">For cultural organisations working across exhibitions, music, theatre, performance, public programmes and participatory arts. Strengthen care and consistency across staff, freelancers and volunteers, including programming, participation, visitor experience, production and leadership teams.</p>
             <p className="pilot-invitation">We’re inviting arts and cultural organisations to explore whether the Culture with Kindness pilot is right for their teams.</p>
             <div className="hero-actions">
@@ -33,8 +33,8 @@ export default function Home() {
           </figure>
         </section>
         <section className="proof-strip page-width" aria-label="Our experience">
-          <div><span className="proof-value">60<span>+</span></span><p>years of combined experience<br />in trauma-informed creative practice</p></div>
-          <div><span className="proof-value">50<span>+</span></span><p>cultural organisations consulted<br />in shaping this programme</p></div>
+          <div><span className="proof-value">60<span>+</span></span><p>years combined team experience<br />in trauma-informed creative practice</p></div>
+          <div><span className="proof-value">50</span><p>cultural organisations listened to<br />in shaping this programme</p></div>
           <div className="proof-statement"><Asterisk className="small-asterisk" size={48} strokeWidth={1.5} aria-hidden="true" /><p>For staff, freelancers<br /><strong>and volunteers.</strong></p></div>
         </section>
 
@@ -42,8 +42,8 @@ export default function Home() {
           <div className="page-width">
             <div className="section-topline"><span className="eyebrow">01 / THE PROGRAMME</span></div>
             <div className="section-heading-row">
-              <h2>Build confident teams.<br />Strengthen shared practice.</h2>
-              <p>Trauma-informed training, resources and focused practice support for arts and cultural organisations. Additional bespoke consultancy is priced separately. Help your staff, freelancers and volunteers develop practical skills and a shared approach to care across programmes, public spaces and working relationships.</p>
+              <h2>Embodied learning and resources</h2>
+              <p>Trauma-informed training, resources and bespoke practice support for arts and cultural organisations. Help your staff, freelancers and volunteers develop practical skills and a shared approach to care across programmes, public spaces and working relationships.</p>
             </div>
             <div className="offer-columns">
               <article>
@@ -60,9 +60,9 @@ export default function Home() {
               </article>
               <article>
                 <span className="offer-icon"><Layers3 size={27} strokeWidth={1.5} /></span>
-                <h3>Focused practice support.</h3>
-                <p>Discuss support tailored to your organisation, including practice reviews and support for exhibitions, performances and events.</p>
-                <a className="text-link" href="#support">Explore focused support <ArrowUpRight size={18} /></a>
+                <h3>Bespoke practice support.</h3>
+                <p>Discuss support shaped around your organisation, from practice reviews and support for exhibitions, performances and events to stakeholder presentations on embedding trauma-informed practice.</p>
+                <a className="text-link" href="#support">Explore bespoke support <ArrowUpRight size={18} /></a>
               </article>
             </div>
             <div className="programme-note">
@@ -72,7 +72,7 @@ export default function Home() {
             </div>
             <aside className="pilot-summary" aria-labelledby="pilot-heading">
               <h3 id="pilot-heading">Why a shared approach matters</h3>
-              <p>Consultation with more than 50 cultural organisations highlighted a shared challenge: building a consistent understanding of trauma-informed practice across teams. People championing this work often felt unsupported when responsibility for care was not shared.</p>
+              <p>In its consultation with more than 50 cultural organisations, Clean Break heard a shared challenge: building a consistent understanding of trauma-informed practice across teams. It also heard that people championing this work could feel unsupported when responsibility for care was not shared.</p>
               <p>Culture with Kindness responds to those conversations with practical training, resources and space for reflection. It is a pilot programme, and the offer will evolve with the organisations taking part.</p>
             </aside>
           </div>
@@ -84,8 +84,8 @@ export default function Home() {
           <div className="page-width resources-layout">
             <figure className="resources-image"><img src={assets.workshop} alt="Participants learning together in a Clean Break creative workshop" width="1200" height="800" loading="lazy" /></figure>
             <div className="resources-copy">
-              <span className="eyebrow">ONLINE RESOURCES</span>
-              <h2>Tools for your<br />day-to-day work.</h2>
+              <span className="eyebrow">03 / INTERACTIVE</span>
+              <h2>Knowledge Hub resources</h2>
               <p>The programme includes access to Clean Break’s Knowledge Hub, with resources and practical tools for working with audiences, participants and artists. Teams can return to these resources throughout their agreed programme access period.</p>
               <a href="https://www.cleanbreak.org.uk/hub-categories/learning/" target="_blank" rel="noopener noreferrer" className="text-link">Explore Clean Break’s Knowledge Hub <ArrowUpRight size={18} /><span className="sr-only"> (opens in a new tab)</span></a>
             </div>
@@ -95,8 +95,8 @@ export default function Home() {
         <section className="support-section section-space" id="support">
           <div className="page-width support-layout">
             <div className="support-intro">
-              <span className="eyebrow">FOCUSED PRACTICE SUPPORT</span>
-              <h2>Support to put<br /><span className="mint-text">learning into practice.</span></h2>
+              <span className="eyebrow">04 / REFLECTIVE</span>
+              <h2>Focused practice support</h2>
               <p>Alongside training and online resources, Clean Break can discuss focused support to help your organisation embed trauma-informed approaches in everyday work.</p>
               <p className="support-note">We’ll agree the scope with you. Additional bespoke consultancy for exhibitions, performances and events is priced separately.</p>
             </div>
@@ -115,8 +115,8 @@ export default function Home() {
               <div className="approach-caption"><span className="eyebrow">THE CLEAN BREAK APPROACH</span><p>Creative spaces.<br />Held with care.</p></div>
             </div>
             <div className="approach-copy">
-              <span className="eyebrow">03 / ROOTED IN EXPERIENCE</span>
-              <h2>Established practice.<br />Experienced people.</h2>
+              <span className="eyebrow">05 / EXPERIENCE</span>
+              <h2>Experience rooted in creative practice</h2>
               <p>Founded in 1979, Clean Break brings decades of theatre-making and participation with women who are criminalised to its work with cultural organisations. Our practice and organisational learning inform how we support teams to develop consistent, trauma-informed approaches.</p>
               <LeadBiographies />
             </div>
@@ -125,11 +125,11 @@ export default function Home() {
 
         <section className="previous-participants-section section-space" id="previous-participants" aria-labelledby="previous-participants-title">
           <div className="page-width">
-            <span className="eyebrow">PREVIOUS TRAINING PARTICIPANTS</span>
+            <span className="eyebrow">06 / PREVIOUS TRAINING PARTICIPANTS</span>
             <h2 id="previous-participants-title">Building on Leading with Kindness</h2>
             <p className="previous-participants-intro">Culture with Kindness builds on our Leading with Kindness training. Here’s what participants told us after the July 2025 workshop at Clean Break.</p>
             <div className="previous-participants-feedback" aria-label="July 2025 Leading with Kindness workshop feedback">
-              <article><strong>100%</strong><p>reported increased skills and knowledge in trauma-informed practice following the workshop.</p><small>13 of 13 respondents: nine strongly agreed and four agreed.</small></article>
+              <article><strong>100%</strong><p>reported more skills and knowledge in trauma-informed practice following the workshop.</p><small>13 of 13 respondents: nine strongly agreed and four agreed.</small></article>
               <article><strong>92%</strong><p>rated the workshop excellent.</p><small>12 of 13 respondents. All 13 rated it excellent or very good.</small></article>
               <blockquote><p>“Both facilitators were prepared, informed, fun, and great teachers. Thank you!”</p><cite>Anonymous participant, July 2025.</cite></blockquote>
             </div>
@@ -153,7 +153,7 @@ export default function Home() {
 
         <section className="journey-section section-space" id="how-it-works">
           <div className="page-width">
-            <div className="section-topline"><span className="eyebrow">HOW IT WORKS FOR YOUR ORGANISATION</span></div>
+            <div className="section-topline"><span className="eyebrow">07 / HOW IT WORKS FOR YOUR ORGANISATION</span></div>
             <h2>From conversation<br />to shared practice.</h2>
             <div className="journey-steps">
               <article><span>01</span><h3>Discuss your needs</h3><p>Talk with Clean Break about your organisation, teams and priorities.</p></article>
@@ -177,7 +177,7 @@ export default function Home() {
         <section id="enquire" className="enquiry-section">
           <div className="page-width enquiry-layout">
             <div>
-              <span className="eyebrow">START WITH A CONVERSATION</span>
+              <span className="eyebrow">09 / START WITH A CONVERSATION</span>
               <h2>Talk to us about<br />your organisation.</h2>
               <p>Tell us your approximate team size, your training or practice priority and your preferred timeframe. We’ll discuss whether Culture with Kindness is a good fit, then provide a proposal confirming the scope, arrangements and fees.</p>
               <a href={enquiryEmail} className="button button-dark">{primaryCta} <ArrowUpRight size={20} /></a>
